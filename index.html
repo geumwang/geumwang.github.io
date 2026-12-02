@@ -331,6 +331,32 @@
   .group .tel{font-family:var(--serif);font-size:clamp(1.5rem,6vw,2rem);letter-spacing:.02em;color:#FBF3E5;display:block;margin-top:.2rem}
   .group .tel:hover{color:#F0C89A}
 
+  /* ── 단체주문 (복지관·기관·기업) ─────────────────────── */
+  .bulk{margin-top:1.6rem}
+  .bulk__features{display:grid;gap:1rem;grid-template-columns:1fr}
+  .bulk__features li{
+    background:var(--ivory);border:1px solid var(--line);border-radius:16px;
+    padding:1.25rem 1.3rem;box-shadow:var(--shadow);
+  }
+  .bulk__no{display:block;font-family:var(--sans);font-size:.7rem;font-weight:700;letter-spacing:.22em;color:var(--brown-light)}
+  .bulk__features h3{font-family:var(--sans);font-size:1rem;font-weight:700;letter-spacing:0;color:var(--brown);margin:.45rem 0 .4rem}
+  .bulk__features p{font-size:.9rem;color:var(--ink-soft)}
+  .bulk__contact{
+    display:grid;gap:1.3rem;margin-top:1rem;padding:clamp(1.3rem,4vw,1.9rem);
+    border-radius:var(--radius);background:rgba(240,230,213,.6);border:1px solid var(--line);
+  }
+  .bulk__contact h3{font-size:1.12rem}
+  .bulk__contact p{margin-top:.6rem;font-size:.92rem;color:var(--ink-soft)}
+  .bulk__contact .bulk__note{margin-top:.8rem;font-size:.84rem;color:var(--ink-faint);line-height:1.72}
+  .bulk__actions{display:grid;gap:.6rem}
+  .bulk__actions .tel{font-family:var(--serif);font-size:clamp(1.4rem,5.5vw,1.8rem);letter-spacing:.02em;color:var(--brown);display:block;text-align:center}
+  .bulk__actions .tel:hover{color:#5A381E}
+  .bulk__actions .btn{width:100%}
+  @media (min-width:760px){
+    .bulk__features{grid-template-columns:repeat(3,1fr)}
+    .bulk__contact{grid-template-columns:1.45fr .55fr;align-items:center;gap:2rem}
+  }
+
   /* ── 원산지 ─────────────────────────────────────────── */
   .origin{display:grid;gap:0;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--ivory)}
   .origin div{display:grid;grid-template-columns:7.5rem 1fr;gap:1rem;padding:.85rem 1.15rem;border-bottom:1px solid var(--line);font-size:.88rem}
@@ -444,6 +470,7 @@
     <nav class="topnav" aria-label="주요 안내">
       <a href="#menu">대표 메뉴</a>
       <a href="#delivery">택배 주문</a>
+      <a href="#bulk">단체주문</a>
       <a href="#store">매장 안내</a>
       <a href="#faq">자주 묻는 질문</a>
     </nav>
@@ -751,6 +778,48 @@
     </div>
   </section>
 
+  <!-- ── 연말 단체주문 (복지관·기관·기업) ───────────────── -->
+  <section class="wrap section" id="bulk">
+    <div class="sec-head">
+      <span class="num">GROUP ORDER</span>
+      <h2>복지관 · 기관 · 기업 연말 단체주문</h2>
+      <p>어르신 식사 나눔, 명절 선물, 행사 답례까지. 특설렁탕을 한 팩씩 개별포장해, 희망하시는 일정에 맞춰 나눠 보내드립니다.</p>
+    </div>
+
+    <div class="bulk">
+      <ul class="bulk__features">
+        <li>
+          <span class="bulk__no">01</span>
+          <h3>1팩씩 개별포장</h3>
+          <p>특설렁탕 790g(2인분)을 <b>한 팩씩 개별포장</b>해, 받으시는 분마다 한 팩씩 나눠 드릴 수 있습니다.</p>
+        </li>
+        <li>
+          <span class="bulk__no">02</span>
+          <h3>희망 일정별 분할 배송</h3>
+          <p>수량이 많아도 한 번에 몰아 보내지 않고, <b>희망하시는 날짜와 차수</b>에 맞춰 나눠 발송합니다.</p>
+        </li>
+        <li>
+          <span class="bulk__no">03</span>
+          <h3>법인 · 직장 아이디 결제</h3>
+          <p>지출증빙이 필요한 기관·기업은 <b>법인·직장 아이디로 주문과 결제</b>를 하실 수 있습니다.</p>
+        </li>
+      </ul>
+
+      <div class="bulk__contact">
+        <div>
+          <h3>수량과 일정, 먼저 편하게 문의해 주세요</h3>
+          <p>몇 팩을, 어느 날짜에, 몇 번에 나눠 받으실지 알려 주시면 그에 맞춰 정성껏 준비합니다. 수량과 일정에 따른 안내는 전화나 스마트스토어 톡톡으로 도와드립니다.</p>
+          <p class="bulk__note">발송은 주문을 받은 뒤 제작해 다음 날 나갑니다(영업일 기준 7일 이내 · 주말·휴무일 제외). 연말에는 주문이 몰리는 만큼 일정이 정해지면 미리 알려 주세요.</p>
+        </div>
+        <div class="bulk__actions">
+          <a class="tel" href="tel:0438826706">043-882-6706</a>
+          <a class="btn btn--primary" href="tel:0438826706">전화로 문의하기</a>
+          <a class="btn btn--ghost" href="https://smartstore.naver.com/geumwangtang" target="_blank" rel="noopener">스마트스토어 톡톡 문의</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- ── 원산지 ────────────────────────────────────────── -->
   <section class="wrap section" id="origin">
     <div class="sec-head">
@@ -780,6 +849,10 @@
       <details>
         <summary>단체 예약은 어떻게 하나요?</summary>
         <div class="a">8~40인 단체는 043-882-6706으로 전화해 예약합니다. 하루 전까지 받고 예약비는 없습니다.</div>
+      </details>
+      <details>
+        <summary>복지관·기업 단체주문도 되나요?</summary>
+        <div class="a">네. 특설렁탕 790g(2인분)을 <b>한 팩씩 개별포장</b>해 보내드리고, <b>희망하시는 일정별로 나눠 발송</b>할 수 있습니다. 지출증빙이 필요한 기관·기업은 <b>법인·직장 아이디로 결제</b>하실 수 있습니다. 수량과 일정은 043-882-6706 또는 스마트스토어 톡톡으로 문의해 주세요.</div>
       </details>
       <details>
         <summary>언제 쉬나요?</summary>
@@ -992,6 +1065,7 @@
       "mainEntity": [
         {"@type": "Question", "name": "주차할 곳이 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "네. 전용 주차장이 20대 이상 있고 대형버스도 주차할 수 있습니다. 테슬라 NACS 충전은 30분까지 무료입니다."}},
         {"@type": "Question", "name": "단체 예약은 어떻게 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "8~40인 단체는 043-882-6706으로 전화해 예약합니다. 하루 전까지 받고 예약비는 없습니다."}},
+        {"@type": "Question", "name": "복지관·기업 단체주문도 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "네. 특설렁탕 790g(2인분)을 한 팩씩 개별포장해 보내드리고, 희망하시는 일정별로 나눠 발송할 수 있습니다. 지출증빙이 필요한 기관·기업은 법인·직장 아이디로 결제하실 수 있습니다. 수량과 일정은 043-882-6706 또는 스마트스토어 톡톡으로 문의해 주세요."}},
         {"@type": "Question", "name": "언제 쉬나요?", "acceptedAnswer": {"@type": "Answer", "text": "매월 1·3째 토요일이 정기휴무입니다. 설날과 추석 당일에만 더 쉬고, 그 밖의 공휴일은 정상 영업합니다."}},
         {"@type": "Question", "name": "택배로 받을 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "네. 네이버 스마트스토어 ‘금왕가마솥설렁탕’과 피클 직거래(@keumwangseolleong5)로 전국에 보냅니다. 스마트스토어는 74,500원 이상, 피클은 7만 원 이상이면 무료배송입니다."}},
         {"@type": "Question", "name": "피클 직거래가 더 저렴한가요?", "acceptedAnswer": {"@type": "Answer", "text": "특설렁탕·도가니탕·금왕탕은 스마트스토어보다 900원씩 저렴하고, 수육플레드 700g은 7,000원 저렴합니다. 수제만두는 500원 저렴하며, 3만·7만·10만 원 구간 오픈 세일도 함께 적용됩니다. 얼큰내장탕은 매장에서는 팔지 않고 스마트스토어·피클에서만 판매하며, 피클이 15,000원으로 스마트스토어(14,900원)보다 100원 비쌉니다."}},
