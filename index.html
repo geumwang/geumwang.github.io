@@ -246,6 +246,21 @@
     .gallery figcaption span{font-size:.72rem}
   }
 
+  /* 매장 사진 (전경 · 홀) */
+  .store-photos{display:grid;gap:1rem;margin-top:1.3rem}
+  @media (min-width:720px){.store-photos{grid-template-columns:1fr 1fr}}
+  .store-photos figure{
+    margin:0;border-radius:16px;overflow:hidden;box-shadow:var(--shadow);
+    background:var(--ivory);border:1px solid var(--line);
+  }
+  .store-photos img{width:100%;aspect-ratio:3/2;object-fit:cover;display:block}
+  .store-photos figcaption{padding:.7rem .95rem .8rem;color:var(--ink);font-size:.88rem;font-weight:700;letter-spacing:.01em}
+  .store-photos figcaption span{display:block;font-weight:400;font-size:.76rem;color:var(--ink-faint);margin-top:.12rem}
+  @media (max-width:479px){
+    .store-photos figcaption{padding:.6rem .75rem .65rem;font-size:.84rem}
+    .store-photos figcaption span{font-size:.72rem}
+  }
+
   /* ── 주문 채널 ──────────────────────────────────────── */
   .channel{margin-top:1.6rem;background:var(--ivory);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
   .channel__head{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem;padding:1.15rem clamp(1.1rem,3.4vw,1.5rem);border-bottom:1px solid var(--line);background:rgba(240,230,213,.45)}
@@ -480,7 +495,9 @@
         "https://geumwang.github.io/assets/hero-seolleongtang.jpg",
         "https://geumwang.github.io/assets/geumwangtang.jpg",
         "https://geumwang.github.io/assets/seolleongtang-spoon.jpg",
-        "https://geumwang.github.io/assets/suyuk-platter.jpg"
+        "https://geumwang.github.io/assets/suyuk-platter.jpg",
+        "https://geumwang.github.io/assets/store-exterior.jpg",
+        "https://geumwang.github.io/assets/store-hall.jpg"
       ],
       "logo": "https://geumwang.github.io/assets/og-cover.jpg",
       "telephone": "+82-43-882-6706",
@@ -1738,6 +1755,19 @@
         <p><b>네이버 영수증 리뷰</b>를 작성해 주시면 <b>음료수를 무료</b>로 드립니다. (소식 알림받기 포함)</p>
         <p style="margin-top:.5rem">포장 주문도 같은 메뉴로 가능합니다. 기본은 <b>비조리</b>로 준비되고, <b>공기밥은 별도</b>입니다. <b>포장 조리 주문은 따로 말씀해 주세요.</b></p>
       </div>
+    </div>
+
+    <div class="store-photos">
+      <figure>
+        <img src="assets/store-exterior.jpg" width="1200" height="800" loading="lazy" decoding="async"
+             alt="금왕설렁탕 매장 전경. 금일로 606 도로변 단층 건물 외관과 앞마당 주차 공간">
+        <figcaption>매장 전경<span>금일로 606 · 앞마당 전용 주차장</span></figcaption>
+      </figure>
+      <figure>
+        <img src="assets/store-hall.jpg" width="1200" height="800" loading="lazy" decoding="async"
+             alt="금왕설렁탕 홀 내부. 창가를 따라 놓인 원목 테이블과 의자, 안쪽 단체석">
+        <figcaption>홀 내부<span>창가 자리와 단체석 · 8~40인 예약</span></figcaption>
+      </figure>
     </div>
   </section>
 

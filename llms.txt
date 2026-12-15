@@ -257,5 +257,7 @@ A. 네. **매월 1일** 전월 누적 구매액 기준으로 단골 쿠폰을 �
 - https://geumwang.github.io/assets/dogani-suyuk.jpg — 도가니수육(스지)
 - https://geumwang.github.io/assets/suyuk-platter.jpg — 수육플레드🚀(차돌양지·스지)
 - https://geumwang.github.io/assets/band-seolleongtang.jpg — 설렁탕 가로형 컷
+- https://geumwang.github.io/assets/store-exterior.jpg — 매장 전경(외관·앞마당 주차)
+- https://geumwang.github.io/assets/store-hall.jpg — 홀 내부(원목 테이블·단체석)
 - https://geumwang.github.io/assets/pickle-qr.png — 피클 친구 추가 QR(@tang)
 - https://geumwang.github.io/assets/og-cover.jpg — 공유용 대표 이미지
