@@ -614,20 +614,20 @@ body.lock .toast.on{transform:translate(-50%,0)}
       '</div>';
   }
 
-  /* 💬 피클 진짜 후기 — 기존 구매자 실제 후기(이름 가운데 글자 가림) */
+  /* 💬 피클 진짜 후기 — 기존 구매자 실제 후기(피클 아이디 첫 글자만) */
   var VOICES = [
-    { name:'정*현 님', meta:'3회 단골', items:['특설렁탕','김치만두'],
+    { name:'j**** 님', meta:'3회 단골', items:['특설렁탕','김치만두'],
       body:'설렁탕과 김치만두가 신선하고 안전하게 잘 도착했어요. 맛있게 먹고 꼭 재주문하겠습니다!', date:'2026-11-14' },
-    { name:'양*혁 님', meta:'인천 송도', items:['특설렁탕'],
+    { name:'t**** 님', meta:'인천 송도', items:['특설렁탕'],
       body:'특설렁탕이 잘 도착해서 방금 점심으로 정말 맛있게 먹었습니다!', date:'2026-11-14' },
-    { name:'김*호 님', meta:'경남 거제', items:['특설렁탕','수제 간장소스'],
+    { name:'k**** 님', meta:'경남 거제', items:['특설렁탕','수제 간장소스'],
       body:'아주 국물이 진하고 맛있었습니다!', date:'2026-12-15' }
   ];
 
   function voicesHTML() {
     return '<section class="sec" id="sec-voices">' +
-      '<div class="sec-head"><h2>💬 피클 진짜 후기</h2><span>기존 구매자 실제 후기 · 이름 가림</span></div>' +
-      '<p class="vhead">피클 직거래로 주문해 주신 분들이 남긴 <b>실제 후기</b>입니다. 사생활 보호를 위해 이름은 가운데 글자를 가렸어요.</p>' +
+      '<div class="sec-head"><h2>💬 피클 진짜 후기</h2><span>기존 구매자 실제 후기 · 아이디 첫 글자만</span></div>' +
+      '<p class="vhead">피클 직거래로 주문해 주신 분들이 남긴 <b>실제 후기</b>입니다. 사생활 보호를 위해 피클 아이디의 맨 첫 글자만 보여 드려요.</p>' +
       '<ul class="voch">' + VOICES.map(function (v) {
         return '<li>' +
           '<div class="vtop"><b class="vwho">' + esc(v.name) + '</b>' +
@@ -638,7 +638,7 @@ body.lock .toast.on{transform:translate(-50%,0)}
           '<div class="vdate">' + esc(v.date).replace(/-/g, '.') + '</div>' +
         '</li>';
       }).join('') + '</ul>' +
-      '<p class="vfoot">후기는 실제 주문·배송이 끝난 손님의 동의를 받아 이름을 가리고 올립니다.</p>' +
+      '<p class="vfoot">후기는 실제 주문·배송이 끝난 손님의 동의를 받아 피클 아이디 첫 글자만 남기고 올립니다.</p>' +
     '</section>';
   }
 
