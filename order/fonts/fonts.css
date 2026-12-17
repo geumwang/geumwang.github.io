@@ -1,0 +1,15 @@
+/* 금왕설렁탕 주문서 — 제목용 명조 서체 (이 페이지에 쓰인 글자만 담은 서브셋) */
+@font-face{
+  font-family:'GW Myeongjo';
+  font-style:normal;
+  font-weight:400;
+  font-display:swap;
+  src:url('myeongjo-400.woff') format('woff');
+}
+@font-face{
+  font-family:'GW Myeongjo';
+  font-style:normal;
+  font-weight:700;
+  font-display:swap;
+  src:url('myeongjo-700.woff') format('woff');
+}
