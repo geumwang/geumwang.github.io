@@ -618,9 +618,9 @@ body.lock .toast.on{transform:translate(-50%,0)}
   var VOICES = [
     { name:'j**** 님', meta:'3회 단골', items:['특설렁탕','김치만두'],
       body:'설렁탕과 김치만두가 신선하고 안전하게 잘 도착했어요. 맛있게 먹고 꼭 재주문하겠습니다!', date:'2026-11-14' },
-    { name:'t**** 님', meta:'인천 송도', items:['특설렁탕'],
+    { name:'t**** 님', items:['특설렁탕'],
       body:'특설렁탕이 잘 도착해서 방금 점심으로 정말 맛있게 먹었습니다!', date:'2026-11-14' },
-    { name:'k**** 님', meta:'경남 거제', items:['특설렁탕','수제 간장소스'],
+    { name:'k**** 님', items:['특설렁탕','수제 간장소스'],
       body:'아주 국물이 진하고 맛있었습니다!', date:'2026-12-15' }
   ];
 
@@ -631,7 +631,7 @@ body.lock .toast.on{transform:translate(-50%,0)}
       '<ul class="voch">' + VOICES.map(function (v) {
         return '<li>' +
           '<div class="vtop"><b class="vwho">' + esc(v.name) + '</b>' +
-            '<span class="vmeta">' + esc(v.meta) + '</span>' +
+            (v.meta ? '<span class="vmeta">' + esc(v.meta) + '</span>' : '') +
             '<span class="vstars">★★★★★</span></div>' +
           '<div class="vitems">' + v.items.map(function (nm) { return '<span>🍲 ' + esc(nm) + '</span>'; }).join('') + '</div>' +
           '<p class="vbody">' + esc(v.body) + '</p>' +
