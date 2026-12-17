@@ -180,6 +180,21 @@ h1{font-family:var(--serif);font-weight:700;font-size:clamp(26px,7.2vw,34px);lin
 .icard p{margin:0;font-size:13.5px;color:var(--ink-2);line-height:1.65}
 .icard p+p{margin-top:6px}
 .icard p b{color:var(--ink);font-weight:700}
+/* 💬 피클 진짜 후기 */
+.vjump{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:800;color:var(--wine);text-decoration:none;padding:9px 14px;border-radius:100px;border:1px solid color-mix(in srgb,var(--wine) 30%,transparent);background:var(--wine-soft)}
+.vhead{margin:0 0 10px;padding:11px 13px;border-radius:12px;background:var(--wine-soft);border:1px solid color-mix(in srgb,var(--wine) 18%,transparent);font-size:13px;line-height:1.6;color:var(--ink-2)}
+.vhead b{color:var(--wine)}
+.voch{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+.voch>li{background:var(--card);border:1px solid var(--line);border-radius:15px;padding:13px 15px;box-shadow:var(--shadow)}
+.voch .vtop{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.voch .vwho{font-size:14px;font-weight:800;color:var(--ink)}
+.voch .vmeta{font-size:11px;font-weight:700;color:var(--ink-3);padding:2px 7px;border-radius:100px;background:var(--paper-2);border:1px solid var(--line)}
+.voch .vstars{margin-left:auto;font-size:12px;letter-spacing:.06em;color:var(--gold)}
+.voch .vitems{display:flex;flex-wrap:wrap;gap:5px;margin:8px 0 0}
+.voch .vitems span{font-size:11.5px;font-weight:800;color:var(--wine);padding:3px 8px;border-radius:7px;background:color-mix(in srgb,var(--wine) 7%,var(--card));border:1px solid color-mix(in srgb,var(--wine) 22%,transparent)}
+.voch .vbody{margin:8px 0 0;font-size:14px;line-height:1.7;color:var(--ink)}
+.voch .vdate{margin-top:8px;font-size:11px;color:var(--ink-3)}
+.vfoot{margin:10px 0 0;font-size:11.5px;color:var(--ink-3)}
 .icard a{color:var(--wine);font-weight:700;text-decoration:none;border-bottom:1px solid color-mix(in srgb,var(--wine) 30%,transparent)}
 .icard.hl{border-color:color-mix(in srgb,var(--wine) 24%,transparent);background:linear-gradient(178deg,color-mix(in srgb,var(--wine) 6%,var(--card)) 0%,var(--card) 62%)}
 .icard.hl h3{color:var(--wine)}
@@ -371,6 +386,7 @@ body.lock .toast.on{transform:translate(-50%,0)}
     <p class="eyebrow">충북 음성군 금왕읍 · 가마솥 사골</p>
     <h1>전국 택배 주문서</h1>
     <p class="lead">문자·전화로 주문하시는 손님을 위한 페이지입니다. <b>메뉴를 담고 받는 분 정보를 적은 뒤, 문자 한 통으로 보내 주세요.</b> 확인하고 결제·발송 안내를 바로 드립니다.</p>
+    <p class="lead" style="margin-top:8px"><a class="vjump" href="#sec-voices">💬 피클 진짜 후기 — 기존 구매자 실제 후기 보기</a></p>
 
     <section class="hero" aria-label="배송 안내">
       <div class="hero-img">
@@ -455,9 +471,9 @@ body.lock .toast.on{transform:translate(-50%,0)}
       spec:[['정량','790g · 2인분 일체형 원팩'],['내장','호주산'],['육수','한우 · 국내산'],['동봉','김치 · 깍두기'],['보관','수령 후 1~2일 냉장 · 3일 이상은 냉동']],
       how:'팩째 끓는 물에 데워 그릇에 옮기면 얼큰한 국물이 그대로 살아 있습니다. 밥을 말아 한 번 더 끓이면 얼큰한 국밥이 됩니다.' },
     { id:'t5', cat:'탕류', name:'갈비탕', size:'790g · 2인분', price:null, soon:true, tag:'준비중', noImg:true,
-      kind:'한우 갈비 · 사골 육수',
-      desc:'한우 갈비를 사골 육수에 오래 끓여 낸 갈비탕을 준비하고 있습니다. 갈비살을 넉넉히 담아 매장에서 드시던 그 맛 그대로 790g 일체형 원팩에 담아 보내드릴 예정입니다.',
-      spec:[['정량','790g · 2인분 일체형 원팩'],['고기','한우 갈비살'],['육수','한우 사골 · 국내산'],['동봉','김치 · 깍두기'],['출시','준비중']],
+      kind:'',
+      desc:'',
+      spec:[['정량','790g · 2인분 일체형 원팩'],['동봉','김치 · 깍두기'],['출시','준비중']],
       how:'출시되면 팩째 끓는 물에 데워 그릇에 옮기시면 매장 가마솥 그대로입니다.' },
 
     { id:'s1', cat:'수육플레드🚀', name:'수육플레드🚀', size:'2~3인분 · 350g', price:35000,
@@ -598,6 +614,34 @@ body.lock .toast.on{transform:translate(-50%,0)}
       '</div>';
   }
 
+  /* 💬 피클 진짜 후기 — 기존 구매자 실제 후기(이름 가운데 글자 가림) */
+  var VOICES = [
+    { name:'정*현 님', meta:'3회 단골', items:['특설렁탕','김치만두'],
+      body:'설렁탕과 김치만두가 신선하고 안전하게 잘 도착했어요. 맛있게 먹고 꼭 재주문하겠습니다!', date:'2026-11-14' },
+    { name:'양*혁 님', meta:'인천 송도', items:['특설렁탕'],
+      body:'특설렁탕이 잘 도착해서 방금 점심으로 정말 맛있게 먹었습니다!', date:'2026-11-14' },
+    { name:'김*호 님', meta:'경남 거제', items:['특설렁탕','수제 간장소스'],
+      body:'아주 국물이 진하고 맛있었습니다!', date:'2026-12-15' }
+  ];
+
+  function voicesHTML() {
+    return '<section class="sec" id="sec-voices">' +
+      '<div class="sec-head"><h2>💬 피클 진짜 후기</h2><span>기존 구매자 실제 후기 · 이름 가림</span></div>' +
+      '<p class="vhead">피클 직거래로 주문해 주신 분들이 남긴 <b>실제 후기</b>입니다. 사생활 보호를 위해 이름은 가운데 글자를 가렸어요.</p>' +
+      '<ul class="voch">' + VOICES.map(function (v) {
+        return '<li>' +
+          '<div class="vtop"><b class="vwho">' + esc(v.name) + '</b>' +
+            '<span class="vmeta">' + esc(v.meta) + '</span>' +
+            '<span class="vstars">★★★★★</span></div>' +
+          '<div class="vitems">' + v.items.map(function (nm) { return '<span>🍲 ' + esc(nm) + '</span>'; }).join('') + '</div>' +
+          '<p class="vbody">' + esc(v.body) + '</p>' +
+          '<div class="vdate">' + esc(v.date).replace(/-/g, '.') + '</div>' +
+        '</li>';
+      }).join('') + '</ul>' +
+      '<p class="vfoot">후기는 실제 주문·배송이 끝난 손님의 동의를 받아 이름을 가리고 올립니다.</p>' +
+    '</section>';
+  }
+
   function infoHTML() {
     return '' +
       '<section class="sec" id="sec-info">' +
@@ -622,7 +666,7 @@ body.lock .toast.on{transform:translate(-50%,0)}
             '<p>배추김치·깍두기는 국내산 배추·무에 고춧가루는 중국산을 혼용합니다.</p></div>' +
           '<div class="icard"><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3.6 2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8L3.5 9.8l5.9-.9Z"/></svg>후기 혜택</h3>' +
             '<p><b>SNS 후기 2,000원</b> — 드셔 보시고 SNS(인스타그램·블로그·엑스·스레드 등)에 후기를 올린 뒤 링크를 문자·카카오톡으로 보내 주시면 다음 주문에서 <b>2,000원 할인</b>해 드립니다.</p>' +
-            '<p><b>주문당 1번</b>이며 <b>육수만 담은 주문은 제외</b>입니다. 피클 앱 메뉴판에서는 배송완료 후 <b>사진 후기 1,000원</b>도 함께 드립니다.</p></div>' +
+            '<p><b>주문당 1번</b>입니다. 피클 앱 메뉴판에서는 배송완료 후 <b>사진 후기 1,000원</b>도 함께 드립니다.</p></div>' +
           '<div class="icard"><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H8l-4 4z"/></svg>주문 · 문의</h3>' +
             '<p>전화 <a href="tel:0438826706">043-882-6706</a> · 문자 <a href="tel:01037873941">010-3787-3941</a></p>' +
             '<p>카카오톡 채널 <a href="' + KAKAO + '" target="_blank" rel="noopener">1:1 문의</a> · 매일 08:00 – 20:00 (매월 1·3째 토요일 휴무)</p></div>' +
@@ -633,7 +677,7 @@ body.lock .toast.on{transform:translate(-50%,0)}
   function renderMenu() {
     var html = '';
     CATS.forEach(function (c, i) {
-      if (c.id === '이용 안내') { html += infoHTML(); return; }
+      if (c.id === '이용 안내') { html += voicesHTML(); html += infoHTML(); return; }
       var items = MENU.filter(function (m) { return m.cat === c.id; });
       var head = '<div class="sec-head"><h2>' + esc(c.label) + '</h2>' + (c.sub ? '<span>' + esc(c.sub) + '</span>' : '') + '</div>';
       var body;
@@ -800,7 +844,6 @@ body.lock .toast.on{transform:translate(-50%,0)}
       '</ol>' +
       '<ul class="rg-warn">' +
         '<li class="hot"><b>전자레인지 사용 불가</b> — 포장 팩 그대로 돌리지 마시고, 반드시 냄비에 옮겨 약한 불로 데워 주세요.</li>' +
-        '<li><b>오래 끓이지 마세요</b> — 이미 푹 익힌 고기라 오래 끓이면 식감이 질겨질 수 있어요.</li>' +
         '<li><b>보관</b> — 개봉 후 <b>냉장 2일 이내</b>에 드시고, 바로 드시지 않을 때는 <b>냉동 보관</b>해 주세요.</li>' +
       '</ul>' +
     '</div>';
