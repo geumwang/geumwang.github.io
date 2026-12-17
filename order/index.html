@@ -323,6 +323,25 @@ footer a.go{display:inline-flex;align-items:center;gap:6px;margin-top:12px;font-
 .fallback textarea{width:100%;min-height:170px;padding:11px;border-radius:10px;border:1px solid var(--line);background:var(--paper-2);color:var(--ink);font-family:var(--sans);font-size:12px;line-height:1.7;resize:vertical;-webkit-user-select:text;user-select:text}
 .fine{margin:16px 0 0;padding:12px 0 0;border-top:1px dashed var(--line);font-size:11.5px;color:var(--ink-3);line-height:1.7}
 .fine b{color:var(--ink-2)}
+/* ── 맛있게 드시는 법 · 주의사항 ── */
+.rguide{margin:16px 0 0;padding:15px 14px 14px;border-radius:14px;border:1px solid var(--line);background:linear-gradient(180deg,color-mix(in srgb,var(--paper-2) 62%,var(--card)),var(--card));box-shadow:0 1px 2px rgba(70,40,20,.04)}
+.rg-h{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap;margin:0;font-family:var(--serif);font-size:15.5px;font-weight:700;letter-spacing:-.01em;line-height:1.35}
+.rg-h span{font-family:var(--sans);font-size:15px;line-height:1}
+.rg-h em{font-family:var(--sans);font-style:normal;font-size:11px;font-weight:700;color:var(--ink-3);letter-spacing:0}
+.rg-steps{list-style:none;margin:11px 0 0;padding:0;display:grid;gap:9px}
+.rg-steps li{display:grid;grid-template-columns:19px 1fr;gap:9px;align-items:start;min-width:0}
+.rg-steps li>i{width:19px;height:19px;margin-top:1px;border-radius:100px;background:var(--wine);color:#fff;font-style:normal;font-size:10.5px;font-weight:700;line-height:19px;text-align:center;font-variant-numeric:tabular-nums}
+.rg-steps li>div{min-width:0}
+.rg-k{display:block;font-size:12px;font-weight:800;color:var(--ink);letter-spacing:-.01em}
+.rg-steps p{margin:1px 0 0;font-size:12px;line-height:1.6;color:var(--ink-2)}
+.rg-steps p b{color:var(--ink);font-weight:800}
+.rg-warn{list-style:none;margin:12px 0 0;padding:11px 0 0;border-top:1px dashed var(--line);display:grid;gap:6px;font-size:11.5px;line-height:1.62;color:var(--ink-2)}
+.rg-warn li{position:relative;padding-left:11px}
+.rg-warn li::before{content:'';position:absolute;left:0;top:.6em;width:4px;height:4px;border-radius:100px;background:var(--ink-3)}
+.rg-warn li b{color:var(--ink);font-weight:800}
+.rg-warn li.hot{color:var(--wine);font-weight:600}
+.rg-warn li.hot::before{background:var(--wine)}
+.rg-warn li.hot b{color:var(--wine);font-weight:800}
 .clear-cart{margin:14px 0 0;font-size:12px;color:var(--ink-3);text-decoration:underline;text-underline-offset:3px;justify-self:start}
 
 .toast{position:fixed;left:50%;bottom:calc(86px + env(safe-area-inset-bottom));transform:translate(-50%,10px);z-index:80;background:color-mix(in srgb,var(--ink) 92%,black);color:var(--paper);font-size:13px;font-weight:600;padding:10px 16px;border-radius:100px;opacity:0;pointer-events:none;transition:.24s;box-shadow:0 10px 24px -10px rgba(0,0,0,.5);max-width:86vw;text-align:center}
@@ -596,6 +615,7 @@ body.lock .toast.on{transform:translate(-50%,0)}
             '<p><b>7만 원 이상 무료배송</b>, 7만 원 미만은 배송비 4,000원입니다. 탕류는 급랭해 보내고 수육플레드🚀는 100% 신선 냉장입니다.</p></div>' +
           '<div class="icard"><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 7h14l-1 13H6z"/><path d="M8.5 7a3.5 3.5 0 0 1 7 0"/></svg>보관 · 데우기</h3>' +
             '<p>탕류는 받으신 뒤 <b>1~2일 안에</b> 드시고, 3일 이상 두실 때는 냉동 보관하세요. 팩째 끓는 물에 넣어 데우면 가마솥 그대로입니다.</p>' +
+            '<p><b>전자레인지에는 돌리지 마시고</b>, 냄비에 옮겨 약한 불로 천천히 데워 주세요. 드시는 법은 주문서 맨 아래에도 적어 두었습니다.</p>' +
             '<p>수제 만두는 냉동 보관하고 드실 만큼 쪄서 드세요. 김치·깍두기는 냉장 보관하며 숙성될수록 깊은 맛이 납니다.</p></div>' +
           '<div class="icard"><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>원산지</h3>' +
             '<p>육수·소머리는 <b>국내산 한우</b>, 차돌양지·내장은 호주산, 스지는 미국산입니다.</p>' +
@@ -767,6 +787,22 @@ body.lock .toast.on{transform:translate(-50%,0)}
     });
   }
 
+  function guideHTML() {
+    return '<div class="rguide">' +
+      '<p class="rg-h"><span aria-hidden="true">🍲</span>맛있게 드시는 법 <em>&amp; 주의사항</em></p>' +
+      '<ol class="rg-steps">' +
+        '<li><i>1</i><div><span class="rg-k">해동</span><p>팩을 그릇(또는 찬물)에 넣어 해동해 주세요.</p></div></li>' +
+        '<li><i>2</i><div><span class="rg-k">가열</span><p>냄비에 옮겨 담아 <b>약한 불</b>로 천천히 데워 주세요. 이미 익힌 고기라 오래 끓이지 않으셔도 됩니다.</p></div></li>' +
+        '<li><i>3</i><div><span class="rg-k">마무리</span><p>취향에 따라 <b>소금 · 후추 · 파</b>를 곁들여 드시면 가장 맛있습니다.</p></div></li>' +
+      '</ol>' +
+      '<ul class="rg-warn">' +
+        '<li class="hot"><b>전자레인지 사용 불가</b> — 포장 팩 그대로 돌리지 마시고, 반드시 냄비에 옮겨 약한 불로 데워 주세요.</li>' +
+        '<li><b>오래 끓이지 마세요</b> — 이미 푹 익힌 고기라 오래 끓이면 식감이 질겨질 수 있어요.</li>' +
+        '<li><b>보관</b> — 개봉 후 <b>냉장 2일 이내</b>에 드시고, 바로 드시지 않을 때는 <b>냉동 보관</b>해 주세요.</li>' +
+      '</ul>' +
+    '</div>';
+  }
+
   function renderCart() {
     var c = calc();
     var empty = !c.count;
@@ -775,7 +811,7 @@ body.lock .toast.on{transform:translate(-50%,0)}
       '<button type="button" class="x" data-act="close">닫기</button></div>' +
       '<div class="cart-scroll" id="cartScroll">' +
         linesHTML() +
-        (empty ? '' : sumHTML() + payHTML() + formHTML() + actHTML() +
+        (empty ? '' : sumHTML() + payHTML() + formHTML() + actHTML() + guideHTML() +
           '<button type="button" class="clear-cart" data-act="clear">장바구니 비우기</button>') +
       '</div>';
     restoreForm();
