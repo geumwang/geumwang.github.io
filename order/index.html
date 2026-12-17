@@ -834,6 +834,7 @@ body.lock .toast.on{transform:translate(-50%,0)}
     scrollMemo = 0;
     overlay.hidden = false;
     document.body.classList.add('lock');
+    document.getElementById('sheet').setAttribute('aria-label', kind === 'detail' ? '메뉴 상세' : '주문서');
     renderSheet();
     requestAnimationFrame(function () { overlay.classList.add('on'); });
     var close = overlay.querySelector('.sheet-close, .cart-head .x');
@@ -892,8 +893,6 @@ body.lock .toast.on{transform:translate(-50%,0)}
     out.push('연락처 ' + (FORM.phone || ''));
     out.push('주소 ' + (FORM.address || ''));
     if (FORM.memo) out.push('요청 사항 ' + FORM.memo);
-    out.push('');
-    out.push('주문 페이지 geumwang.github.io/order');
     return out.join('\n');
   }
 
