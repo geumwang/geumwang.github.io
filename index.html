@@ -324,8 +324,9 @@
   .hours div:last-child{border-bottom:0}
   .hours b{color:var(--ink);font-variant-numeric:tabular-nums}
   .card--menu .hours b{white-space:nowrap}
-  .card--menu .hours .hours--suyuk{gap:.5rem;font-size:clamp(.78rem,3.5vw,.9rem)}
-  .card--menu .hours .hours--suyuk b small{font-size:.82em;font-weight:400;color:var(--ink-soft);letter-spacing:0}
+  .card--menu .hours .hours--pair{gap:.5rem;font-size:clamp(.78rem,3.5vw,.9rem)}
+  .card--menu .hours .hours--pair span,.card--menu .hours .hours--pair b{white-space:nowrap}
+  .card--menu .hours .hours--pair b small{font-size:.82em;font-weight:400;color:var(--ink-soft);letter-spacing:0}
 
   .amenity{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.2rem}
   .amenity li{
@@ -1716,7 +1717,7 @@
         <span class="eyebrow">충북 음성군 금왕읍 · 금일로 606</span>
         <h1>금왕설렁탕<span class="sub">전통의 깊은 맛, 사골 진국</span></h1>
         <p class="lead">
-          소뼈를 <strong>가마솥에 오래 우려낸 사골 진국</strong>에 차돌양지 고기를 올려 냅니다.
+          한우 소뼈를 <strong>가마솥에 오래 우려낸 사골 진국</strong>에 차돌양지 고기를 올려 냅니다.
           <span class="sm-hide">매일 아침 <strong>08:00</strong>에 문을 열고 저녁 <strong>20:00</strong>까지,
           매월 1·3째 토요일과 1월 1일·설날·추석 당일만 쉽니다.</span>
         </p>
@@ -1868,13 +1869,11 @@
       <div class="card card--menu">
         <h3>매장 차림표</h3>
         <div class="hours">
-          <div><span>설렁탕</span><b>12,000원</b></div>
-          <div><span>특설렁탕</span><b>14,000원</b></div>
-          <div><span>소머리국밥</span><b>13,000원</b></div>
-          <div><span>특소머리국밥</span><b>15,000원</b></div>
+          <div class="hours--pair"><span>설렁탕 · 특설렁탕</span><b>12,000원 · 14,000원</b></div>
+          <div class="hours--pair"><span>소머리 · 특소머리국밥</span><b>13,000원 · 15,000원</b></div>
           <div><span>도가니탕</span><b>19,000원</b></div>
           <div><span>금왕탕</span><b>21,000원</b></div>
-          <div class="hours--suyuk"><span>모둠수육 · 도가니수육</span><b><small>소</small> 52,000원 · <small>대</small> 62,000원</b></div>
+          <div class="hours--pair"><span>모둠수육 · 도가니수육</span><b><small>소</small> 52,000원 · <small>대</small> 62,000원</b></div>
         </div>
         <p style="margin-top:.7rem;font-size:.82rem;color:#8A7A6B">매장 식사 가격입니다.</p>
       </div>
