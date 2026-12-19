@@ -324,6 +324,8 @@
   .hours div:last-child{border-bottom:0}
   .hours b{color:var(--ink);font-variant-numeric:tabular-nums}
   .card--menu .hours b{white-space:nowrap}
+  .card--menu .hours .hours--suyuk{gap:.5rem;font-size:clamp(.78rem,3.5vw,.9rem)}
+  .card--menu .hours .hours--suyuk b small{font-size:.82em;font-weight:400;color:var(--ink-soft);letter-spacing:0}
 
   .amenity{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.2rem}
   .amenity li{
@@ -1867,10 +1869,12 @@
         <h3>매장 차림표</h3>
         <div class="hours">
           <div><span>설렁탕</span><b>12,000원</b></div>
+          <div><span>특설렁탕</span><b>14,000원</b></div>
           <div><span>소머리국밥</span><b>13,000원</b></div>
+          <div><span>특소머리국밥</span><b>15,000원</b></div>
           <div><span>도가니탕</span><b>19,000원</b></div>
           <div><span>금왕탕</span><b>21,000원</b></div>
-          <div><span>모둠수육 · 도가니수육</span><b>52,000원</b></div>
+          <div class="hours--suyuk"><span>모둠수육 · 도가니수육</span><b><small>소</small> 52,000원 · <small>대</small> 62,000원</b></div>
         </div>
         <p style="margin-top:.7rem;font-size:.82rem;color:#8A7A6B">매장 식사 가격입니다.</p>
       </div>
