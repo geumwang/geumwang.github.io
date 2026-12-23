@@ -300,6 +300,13 @@
   .note li::before{content:"";position:absolute;left:0;top:.72em;width:4px;height:4px;border-radius:50%;background:var(--brown-light)}
 
   .channel__foot{display:flex;flex-wrap:wrap;gap:.6rem;padding:0 clamp(1.1rem,3.4vw,1.5rem) clamp(1.2rem,3.4vw,1.6rem)}
+  @media (max-width:759px){
+    #delivery .channel__foot{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem}
+    #delivery .channel__foot .btn{padding:.85rem .5rem;font-size:.9rem;white-space:nowrap}
+  }
+  @media (max-width:399px){
+    #delivery .channel__foot .btn{padding:.82rem .3rem;font-size:.82rem}
+  }
 
   /* 피클 직거래 */
   .pickle{display:grid;gap:1.4rem}
