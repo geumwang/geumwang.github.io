@@ -351,6 +351,10 @@
   }
   .group .btn--primary{background:#F5EBDC;color:#2A211A;box-shadow:none}
   .group .btn--primary:hover{background:#fff}
+  .group__btns{display:grid;gap:.6rem;margin-top:1rem}
+  .group__btns .btn{width:100%}
+  .group .btn--ghost{background:transparent;color:#F5EBDC;border-color:rgba(245,235,220,.38)}
+  .group .btn--ghost:hover{background:rgba(245,235,220,.12)}
   .group .tel{font-family:var(--serif);font-size:clamp(1.5rem,6vw,2rem);letter-spacing:.02em;color:#FBF3E5;display:block;margin-top:.2rem}
   .group .tel:hover{color:#F0C89A}
 
@@ -2160,8 +2164,6 @@
       </div>
       <div class="channel__foot">
         <a class="btn btn--primary" href="https://mkt.shopping.naver.com/link/6b111d5c27c4f51178abb850?nt_source=homepage&amp;nt_medium=web&amp;nt_detail=smartstore" target="_blank" rel="noopener">스마트스토어에서 보기</a>
-        <a class="btn btn--ghost" href="https://pf.kakao.com/_jvwxan/chat" target="_blank" rel="noopener">카카오톡 채널 문의</a>
-        <a class="btn btn--ghost" href="tel:0438826706">전화로 문의</a>
       </div>
     </div>
   </section>
@@ -2178,7 +2180,11 @@
       </div>
       <div>
         <a class="tel" href="tel:0438826706">043-882-6706</a>
-        <a class="btn btn--primary" style="margin-top:1rem;width:100%" href="tel:0438826706">지금 전화하기</a>
+        <div class="group__btns">
+          <a class="btn btn--primary" href="tel:0438826706">지금 전화하기</a>
+          <a class="btn btn--ghost" href="sms:01037873941">문자 문의 010-3787-3941</a>
+          <a class="btn btn--ghost" href="https://pf.kakao.com/_jvwxan/chat" target="_blank" rel="noopener">카카오톡 채널 문의</a>
+        </div>
       </div>
     </div>
   </section>
