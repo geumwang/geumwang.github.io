@@ -526,7 +526,7 @@
     body{background:#fff}
   }
 </style>
-<!-- ── 구조화 데이터 (Restaurant / ItemList·Product / FAQPage) ── 2026-12-29 갱신 · 본문 화면과 무관 -->
+<!-- ── 구조화 데이터 (Restaurant / ItemList·Product / FAQPage) ── 2026-12-31 갱신 · 본문 화면과 무관 -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -949,15 +949,6 @@
               },
               {
                 "@type": "MenuItem",
-                "name": "내장곰탕",
-                "offers": {
-                  "@type": "Offer",
-                  "price": "14000",
-                  "priceCurrency": "KRW"
-                }
-              },
-              {
-                "@type": "MenuItem",
                 "name": "도가니탕",
                 "description": "스지 고기 200g",
                 "offers": {
@@ -1032,15 +1023,6 @@
               {
                 "@type": "MenuItem",
                 "name": "특설렁탕 790g (2인분)",
-                "offers": {
-                  "@type": "Offer",
-                  "price": "14000",
-                  "priceCurrency": "KRW"
-                }
-              },
-              {
-                "@type": "MenuItem",
-                "name": "얼큰내장탕 790g (2인분 · 택배 전용)",
                 "offers": {
                   "@type": "Offer",
                   "price": "14000",
@@ -1174,15 +1156,6 @@
               },
               {
                 "@type": "MenuItem",
-                "name": "얼큰내장탕 790g",
-                "offers": {
-                  "@type": "Offer",
-                  "price": "14000",
-                  "priceCurrency": "KRW"
-                }
-              },
-              {
-                "@type": "MenuItem",
                 "name": "도가니탕 (고기 200g)",
                 "offers": {
                   "@type": "Offer",
@@ -1291,7 +1264,7 @@
       "name": "금왕설렁탕 전국 택배 상품 (홈페이지 주문서·피클 직거래)",
       "description": "홈페이지 전국 택배 주문서와 피클 직거래(@tang)에서 판매하는 택배 상품. 주문 접수 후 제작해 다음 날 발송합니다(영업일 기준 7일 이내, 주말·휴무일 제외). 7만 원 이상 무료배송, 7만 원 미만 배송비 4,000원.",
       "itemListOrder": "https://schema.org/ItemListOrderAscending",
-      "numberOfItems": 11,
+      "numberOfItems": 10,
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -1764,60 +1737,6 @@
           "position": 10,
           "item": {
             "@type": "Product",
-            "@id": "https://geumwang.github.io/#product-eolkeun-naejangtang-790",
-            "name": "얼큰내장탕 790g (2인분)",
-            "description": "얼큰한 내장탕 790g. 매장에서는 판매하지 않고 홈페이지 주문서·피클 직거래·스마트스토어 택배로만 판매합니다.",
-            "brand": {
-              "@type": "Brand",
-              "name": "금왕설렁탕"
-            },
-            "category": "설렁탕·탕·수육 밀키트 (냉동·냉장 택배)",
-            "image": "https://geumwang.github.io/order/images/naejang.jpg",
-            "weight": {
-              "@type": "QuantitativeValue",
-              "value": 790,
-              "unitCode": "GRM"
-            },
-            "offers": {
-              "@type": "Offer",
-              "price": "14000",
-              "priceCurrency": "KRW",
-              "availability": "https://schema.org/InStock",
-              "url": "https://geumwang.github.io/order/",
-              "seller": {
-                "@type": "Organization",
-                "name": "금왕설렁탕"
-              },
-              "shippingDetails": {
-                "@type": "OfferShippingDetails",
-                "shippingRate": {
-                  "@type": "MonetaryAmount",
-                  "value": "4000",
-                  "currency": "KRW"
-                },
-                "shippingDestination": {
-                  "@type": "DefinedRegion",
-                  "addressCountry": "KR"
-                },
-                "deliveryTime": {
-                  "@type": "ShippingDeliveryTime",
-                  "handlingTime": {
-                    "@type": "QuantitativeValue",
-                    "minValue": 1,
-                    "maxValue": 7,
-                    "unitCode": "DAY"
-                  }
-                },
-                "description": "전국 택배. 7만 원 이상 무료배송, 7만 원 미만 배송비 4,000원. 주문 접수 후 제작해 다음 날 발송(영업일 기준 7일 이내, 주말·휴무일 제외)."
-              }
-            }
-          }
-        },
-        {
-          "@type": "ListItem",
-          "position": 11,
-          "item": {
-            "@type": "Product",
             "@id": "https://geumwang.github.io/#product-handmade-mandu-6",
             "name": "수제만두 6알 330g (김치만두·고기만두)",
             "description": "직접 빚은 김치만두·고기만두 1팩 6알 330g. 택배 전용 상품으로, 매장에서 드시는 만두(한 접시 6,000원)와는 다른 상품입니다.",
@@ -1978,7 +1897,7 @@
           "name": "김치·깍두기 원산지는 어디인가요?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "배추와 무는 국내산이고 고춧가루는 중국산을 씁니다. 매장에서 직접 담급니다. 육수와 소머리는 국내산 한우, 차돌양지·내장은 호주산, 스지는 미국산입니다."
+            "text": "배추와 무는 국내산이고 고춧가루는 중국산을 씁니다. 매장에서 직접 담급니다. 육수와 소머리는 국내산 한우, 차돌양지는 호주산, 스지는 미국산입니다."
           }
         },
         {
@@ -2042,7 +1961,7 @@
           "name": "홈페이지 주문서와 피클 직거래 가격은 같은가요?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "네. 홈페이지 전국 택배 주문서와 피클 직거래(@tang)는 같은 가격입니다. 피클 직거래에서는 3만·7만·10만 원 구간 12월 오픈 세일과 단골 쿠폰·정기구독 예약 혜택을 함께 받을 수 있습니다. 얼큰내장탕은 매장에서 팔지 않고 주문서·피클·스마트스토어에서만 판매합니다."
+            "text": "네. 홈페이지 전국 택배 주문서와 피클 직거래(@tang)는 같은 가격입니다. 피클 직거래에서는 3만·7만·10만 원 구간 12월 오픈 세일과 단골 쿠폰·정기구독 예약 혜택을 함께 받을 수 있습니다."
           }
         },
         {
@@ -2168,7 +2087,7 @@
     <div class="sec-head">
       <span class="num">MENU</span>
       <h2>가마솥에서 나오는 세 그릇</h2>
-      <p>같은 사골 진국에 고기와 부위만 달리해 냅니다. 매장에서 갓 끓여 내고, 택배용은 한우육수를 넉넉히 담아 한 팩에 급랭해 보냅니다. 얼큰내장탕과 택배 전용 수제만두는 매장에서는 내지 않고 홈페이지 주문서·피클 직거래·스마트스토어로만 보냅니다.</p>
+      <p>같은 사골 진국에 고기와 부위만 달리해 냅니다. 매장에서 갓 끓여 내고, 택배용은 한우육수를 넉넉히 담아 한 팩에 급랭해 보냅니다. 택배 전용 수제만두는 매장에서는 내지 않고 홈페이지 주문서·피클 직거래·스마트스토어로만 보냅니다.</p>
     </div>
     <ul class="menu">
       <li>
@@ -2321,7 +2240,6 @@
             <tr><td>특설렁탕</td><td>790g (2인분) · 차돌양지 90g</td><td class="num">14,000원</td></tr>
             <tr><td>도가니탕</td><td>고기 200g</td><td class="num">19,000원</td></tr>
             <tr><td>금왕탕</td><td>고기 230g</td><td class="num">21,000원</td></tr>
-            <tr><td>얼큰내장탕 <small>택배 전용</small></td><td>790g (2인분)</td><td class="num">14,000원</td></tr>
             <tr><td><span class="nowrap">수육플레드🚀</span></td><td>350g (2~3인분)</td><td class="num">35,000원</td></tr>
             <tr><td><span class="nowrap">수육플레드🚀</span></td><td>700g (3~4인분) · 2팩</td><td class="num">70,000원</td></tr>
             <tr><td>종합선물세트 A</td><td>특설렁탕 3 + 도가니탕 2 + 금왕탕 1</td><td class="num">101,000원<small>무료배송</small></td></tr>
@@ -2388,7 +2306,6 @@
                 <tr><td>특설렁탕</td><td>790g (2인분) · 차돌양지 90g</td><td class="num">14,000원</td></tr>
                 <tr><td>도가니탕</td><td>고기 200g</td><td class="num">19,000원</td></tr>
                 <tr><td>금왕탕</td><td>고기 230g</td><td class="num">21,000원</td></tr>
-                <tr><td>얼큰내장탕</td><td>790g</td><td class="num">14,000원</td></tr>
                 <tr><td><span class="nowrap">수육플레드🚀</span></td><td>350g (2~3인분)</td><td class="num">35,000원</td></tr>
                 <tr><td><span class="nowrap">수육플레드🚀</span></td><td>700g (3~4인분)</td><td class="num">70,000원</td></tr>
                 <tr><td>수제만두 <small>택배 전용</small></td><td>6알</td><td class="num">7,000원</td></tr>
@@ -2449,7 +2366,7 @@
         <div class="note">
           <b>스마트스토어 안내</b>
           <ul>
-            <li>특설렁탕·도가니탕·금왕탕·얼큰내장탕·수육플레드🚀·수제만두·김치·깍두기·한우육수·종합선물세트를 판매합니다</li>
+            <li>특설렁탕·도가니탕·금왕탕·수육플레드🚀·수제만두·김치·깍두기·한우육수·종합선물세트를 판매합니다</li>
             <li>상품 구성, 판매가, 배송비는 <b>스마트스토어 상품 페이지</b>에서 확인해 주세요</li>
             <li>주문·배송 문의는 스마트스토어 톡톡, 카카오톡 채널, 전화로 도와드립니다</li>
           </ul>
@@ -2533,7 +2450,7 @@
     </div>
     <dl class="origin">
       <div><dt>육수 · 소머리</dt><dd>국내산 한우</dd></div>
-      <div><dt>차돌양지 · 내장</dt><dd>호주산</dd></div>
+      <div><dt>차돌양지</dt><dd>호주산</dd></div>
       <div><dt>스지</dt><dd>미국산</dd></div>
       <div><dt>김치 · 깍두기</dt><dd>국내산 배추·무 (고춧가루 중국산)</dd></div>
     </dl>
@@ -2605,7 +2522,7 @@
       </details>
       <details>
         <summary>홈페이지 주문서와 피클 직거래 가격은 같은가요?</summary>
-        <div class="a">네. 홈페이지 주문서와 피클 직거래(@tang)는 같은 가격입니다. 피클 직거래에서는 3만·7만·10만 원 구간 <b>12월 오픈 세일</b>과 단골 쿠폰·정기구독 예약 혜택을 함께 받으실 수 있습니다. 얼큰내장탕은 매장에서는 팔지 않고 주문서·피클·스마트스토어에서만 판매합니다.</div>
+        <div class="a">네. 홈페이지 주문서와 피클 직거래(@tang)는 같은 가격입니다. 피클 직거래에서는 3만·7만·10만 원 구간 <b>12월 오픈 세일</b>과 단골 쿠폰·정기구독 예약 혜택을 함께 받으실 수 있습니다.</div>
       </details>
       <details>
         <summary>피클에서 카드·간편결제로도 결제할 수 있나요?</summary>
